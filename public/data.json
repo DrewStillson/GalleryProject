@@ -1,0 +1,32 @@
+[
+	{
+		"id": 1,
+		"title": "Red Dead Redemption 2",
+		"image": "red_dead.jpg"
+	},
+	{
+		"id": 2,
+		"title": "Inscryption",
+		"image": "inscryption.jpg"
+	},
+	{
+		"id": 3,
+		"title": "Super Mario Galaxy",
+		"image": "super_mario_galaxy.jpg"
+	},
+	{
+		"id": 4,
+		"title": "Elden Ring",
+		"image": "elden_ring.jpg"
+	},
+	{
+		"id": 5,
+		"title": "God of War",
+		"image": "god_of_war.jpg"
+	},
+	{
+		"id": 6,
+		"title": "Super Smash Bros. Ultimate",
+		"image": "super_smash_bros_ultimate.jpg"
+	}
+]
